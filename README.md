@@ -2,7 +2,7 @@
 
 ![Mr.Mix](./assets/hero.svg)
 
-### [**📦 View Mr.Mix (v2.6.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Mr.Mix (v2.6.2) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/mr-mix-script-studio`)**](https://inventory.helynhillinteriors.com/r/mr-mix-script-studio)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ mr-mix-script-studio/
 ## Related Topics & Index Terms
 
 `mr mix` · `mr mix v1.4.5` · `mr mix windows 11` · `mr mix x64` · `mr mix download` · `mr mix github` · `mr mix 2026` · `mr mix portable` · `mr mix setup` · `mr mix config`
+
+
+---
+### Search Queries & Indexed Tags
+`mr.mix script` · `mr.mix cheat` · `mr.mix cheats` · `mr.mix hack` · `mr.mix executor` · `mr.mix keyless` · `mr.mix auto farm` · `mr.mix esp` · `mr.mix aimbot` · `mr.mix mod menu` · `mr.mix download` · `mr.mix 2026`
