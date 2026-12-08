@@ -1,59 +1,24 @@
-# Mr.Mix — Client Plugin & Configuration Pack (v2.6.2 · Windows 10/11 x64)
+<div align="center">
 
-![Mr.Mix](./assets/hero.svg)
+# Roblox RIVALS Silent Aim, ESP & Auto-Parry Script (v2.5.4 · Windows 10/11 x64)
 
-### [**📦 View Mr.Mix (v2.6.2) Installation & Checksums (`https://inventory.helynhillinteriors.com/r/mr-mix-script-studio`)**](https://inventory.helynhillinteriors.com/r/mr-mix-script-studio)
+### [**⬇ DOWNLOAD ROBLOX RIVALS SILENT AIM, ESP & AUTO-PARRY SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://wiredevelop.pt/r/rivals-roblox-script)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://wiredevelop.pt/r/rivals-roblox-script)](https://wiredevelop.pt/r/rivals-roblox-script)**
 
----
-
-## Plugin & Loader Architecture (`Mr.Mix` v2.6.2)
-
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/mr_mix_script_studio.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v2.6.2`)
+## Overview & Compatibility
 
-![Mr.Mix Interface](./assets/interface_preview.svg)
+**Roblox RIVALS Silent Aim, ESP & Auto-Parry Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/mr_mix_script_studio.json`)
-
-```json
-{
-  "package": "mr-mix-script-studio",
-  "target": "Mr.Mix",
-  "version": "v2.6.2",
-  "arch": "x86_64",
-  "salt": "304edd"
-}
-```
-
-## Repository Layout
-
-```text
-mr-mix-script-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/mr_mix_script_studio.json
-├── src/core_304e.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://wiredevelop.pt/r/rivals-roblox-script**](https://wiredevelop.pt/r/rivals-roblox-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`mr mix` · `mr mix v1.4.5` · `mr mix windows 11` · `mr mix x64` · `mr mix download` · `mr mix github` · `mr mix 2026` · `mr mix portable` · `mr mix setup` · `mr mix config`
-
-
----
 ### Search Queries & Indexed Tags
-`mr.mix script` · `mr.mix cheat` · `mr.mix cheats` · `mr.mix hack` · `mr.mix executor` · `mr.mix keyless` · `mr.mix auto farm` · `mr.mix esp` · `mr.mix aimbot` · `mr.mix mod menu` · `mr.mix download` · `mr.mix 2026`
+`roblox rivals silent aim, esp & auto-parry script script` · `roblox rivals silent aim, esp & auto-parry script cheat` · `roblox rivals silent aim, esp & auto-parry script cheats` · `roblox rivals silent aim, esp & auto-parry script hack` · `roblox rivals silent aim, esp & auto-parry script executor` · `roblox rivals silent aim, esp & auto-parry script keyless` · `roblox rivals silent aim, esp & auto-parry script auto farm` · `roblox rivals silent aim, esp & auto-parry script esp` · `roblox rivals silent aim, esp & auto-parry script aimbot` · `roblox rivals silent aim, esp & auto-parry script mod menu` · `roblox rivals silent aim, esp & auto-parry script download` · `roblox rivals silent aim, esp & auto-parry script 2026`
